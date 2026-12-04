@@ -41,7 +41,7 @@
 1. 문제 버전 `vX.Y.Z` 와 마지막 정상 버전 `vA.B.C` 를 정한다.
 2. 이슈를 만들고(bugfix), 워크트리에서 문제 변경을 되돌린다.
    - 일부만 문제면 해당 커밋만 `git revert`, 전부면 `git diff vA.B.C vX.Y.Z` 의 역을 적용한다.
-   - `TradeLedger.toc` 의 `## Version` 을 `X.Y.(Z+1)` 로, `CHANGELOG.md` 에 "vX.Y.Z 의 {변경} 되돌림" 절을 추가한다.
+   - `TradeLedger.toc` 의 `## Version` 을 `X.Y.(Z+1)` 로, `CHANGELOG.md` 에 "Reverted {change} from vX.Y.Z." 항목을 담은 `X.Y.(Z+1)` 절을 추가한다 (CHANGELOG 는 영어로 쓴다).
 3. 일반 PR 절차(검증·리뷰·merge)를 거친다 → 롤백도 `main` 이력에 남아야 다음 릴리스가 문제 변경을 다시 싣지 않는다.
 4. `/adk:release X.Y.(Z+1)` → `/curseforge:deploy vX.Y.(Z+1)` 로 배포하고 1~3을 확인한다.
 5. 문제 버전 정리
