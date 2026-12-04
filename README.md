@@ -24,7 +24,7 @@ Trade completion/cancellation announcements and trade history ledger for World o
 ## Requirements
 
 - World of Warcraft: Midnight (12.0.0+)
-- Interface: 120105
+- Interface: 120107
 
 ## License
 

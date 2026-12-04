@@ -1,5 +1,10 @@
 # TradeLedger Changelog
 
+## [1.1.1] - 2026-12-04
+
+### Changed
+- Interface 번호를 `120107` (Midnight 12.1.7) 으로 갱신.
+
 ## [1.1.0] - 2026-11-15
 
 ### Changed
